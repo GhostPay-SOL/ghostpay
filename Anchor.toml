@@ -1,0 +1,10 @@
+﻿[toolchain]
+anchor_version = "0.31.0"
+
+[programs.localnet]
+ghostpay = "ywFfigHHQdNXqW1ntb9T17vwiJozcmEfX1ewUW4vwJhf"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
