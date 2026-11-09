@@ -1,0 +1,17 @@
+﻿use anchor_lang::prelude::*;
+
+#[error_code]
+pub enum GhostError {
+    #[msg("Note has already been spent")]
+    NoteAlreadySpent,
+    #[msg("Invalid commitment")]
+    InvalidCommitment,
+    #[msg("Pool is paused")]
+    PoolPaused,
+    #[msg("Insufficient liquidity")]
+    InsufficientLiquidity,
+    #[msg("Proof verification failed")]
+    ProofVerificationFailed,
+    #[msg("Unauthorized")]
+    Unauthorized,
+}
