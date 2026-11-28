@@ -9,3 +9,5 @@ Nullifier is revealed and marked spent.
 ## Withdraw
 
 Proof is verified before funds release.
+
+

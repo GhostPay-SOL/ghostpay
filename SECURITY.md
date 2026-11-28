@@ -1,1 +1,3 @@
-﻿Report vulnerabilities to security@ghostpaysol.site, not in public issues.
+﻿Report vulnerabilities to security@miragesol.site, not in public issues.
+
+

@@ -1,11 +1,11 @@
 ﻿[package]
-name = "ghostpay"
+name = "mirage"
 version = "0.1.0"
 edition = "2021"
 
 [lib]
 crate-type = ["cdylib", "lib"]
-name = "ghostpay"
+name = "mirage"
 
 [features]
 default = []
@@ -13,3 +13,5 @@ no-entrypoint = []
 
 [dependencies]
 anchor-lang = "0.31.0"
+
+

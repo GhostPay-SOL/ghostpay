@@ -5,10 +5,10 @@ declare_id!("ywFfigHHQdNXqW1ntb9T17vwiJozcmEfX1ewUW4vwJhf");
 pub mod state;
 pub mod errors;
 use state::*;
-use errors::GhostError;
+use errors::MirageError;
 
 #[program]
-pub mod ghostpay {
+pub mod mirage {
     use super::*;
 
     pub fn initialize(ctx: Context<Initialize>, fee_bps: u16) -> Result<()> {
@@ -94,4 +94,6 @@ pub struct SetPause<'info> {
     #[account(mut)]
     pub pool: AccountInfo<'info>,
 }
+
+
 

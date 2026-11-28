@@ -9,3 +9,5 @@ Deposit writes a commitment leaf. Transfer spends a nullifier.
 ## Fee handling
 
 Fee taken in bps on withdraw, accrued to the vault.
+
+

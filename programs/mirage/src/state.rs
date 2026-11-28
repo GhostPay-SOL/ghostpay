@@ -14,3 +14,5 @@ pub struct Note {
     pub leaf_index: u64,
     pub spent: bool,
 }
+
+

@@ -1,10 +1,10 @@
-# ghostpay
+﻿# mirage
 
 Private transfers on Solana.
 
 ## What it is
 
-Ghost-inspired. Not affiliated with the original GhostPay, which targets EVM and Bitcoin; this is a Solana implementation.
+Not affiliated with Mirage Protocol, which targets EVM yield tokens; this is a Solana implementation.
 
 A fixed-denomination shielded pool.
 
@@ -28,3 +28,4 @@ Circuit in progress.
 ## License
 
 MIT
+

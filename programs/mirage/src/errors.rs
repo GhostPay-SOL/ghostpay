@@ -1,7 +1,7 @@
 ﻿use anchor_lang::prelude::*;
 
 #[error_code]
-pub enum GhostError {
+pub enum MirageError {
     #[msg("Note has already been spent")]
     NoteAlreadySpent,
     #[msg("Invalid commitment")]
@@ -15,3 +15,5 @@ pub enum GhostError {
     #[msg("Unauthorized")]
     Unauthorized,
 }
+
+
