@@ -11,3 +11,6 @@ Nullifier is revealed and marked spent.
 Proof is verified before funds release.
 
 
+
+
+
