@@ -23,7 +23,7 @@ See `docs/`.
 
 ## Status
 
-Devnet only. Unaudited. Circuit in progress.
+Circuit in progress.
 
 ## License
 
