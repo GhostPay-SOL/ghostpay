@@ -23,7 +23,7 @@ See `docs/`.
 
 ## Status
 
-Circuit in progress.
+Not deployed yet. Unaudited. Instructions implemented, not compiling.
 
 ## License
 
