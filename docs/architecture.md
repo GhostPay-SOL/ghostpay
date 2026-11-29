@@ -14,3 +14,5 @@ Fee taken in bps on withdraw, accrued to the vault.
 
 
 
+
+See `protocol.md` for the transfer flow.

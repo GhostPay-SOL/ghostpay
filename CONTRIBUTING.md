@@ -4,3 +4,5 @@
 
 
 
+
+Keep commits small and scoped.
