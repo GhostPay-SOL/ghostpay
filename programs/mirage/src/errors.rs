@@ -14,9 +14,8 @@ pub enum MirageError {
     ProofVerificationFailed,
     #[msg("Unauthorized")]
     Unauthorized,
+    #[msg("Arithmetic overflow")]
+    Overflow,
+    #[msg("Amount below minimum")]
+    ZeroAmount,
 }
-
-
-
-
-

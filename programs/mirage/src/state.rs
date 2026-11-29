@@ -2,8 +2,10 @@
 
 #[account]
 pub struct Pool {
+    pub authority: Pubkey,
     pub denomination: u64,
     pub fee_bps: u16,
+    pub leaf_count: u64,
     pub paused: bool,
     pub bump: u8,
 }
@@ -15,7 +17,8 @@ pub struct Note {
     pub spent: bool,
 }
 
-
-
-
-
+#[account]
+pub struct Nullifier {
+    pub hash: [u8; 32],
+    pub spent_at: i64,
+}
